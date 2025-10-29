@@ -1,73 +1,103 @@
-# React + TypeScript + Vite
+# 🍳 Recipe Ideas — React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 👤 User Persona
 
-Currently, two official plugins are available:
+**Taylor** — a busy professional who wants to quickly discover easy recipe ideas using the ingredients already available at home.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌟 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Recipe Ideas** is a lightweight web application that allows users to search for recipes by entering one or more ingredients.  
+It connects to **TheMealDB API** to display recipe images and names instantly.  
+The purpose is to make cooking simpler for people who want quick inspiration without browsing through long recipe lists.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🧩 Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- 🔍 **Search by Ingredient:** Type any ingredient (e.g., “egg”, “chicken”, “onion”) to get matching recipes.
+- 🌐 **Live Data Fetching:** Uses TheMealDB API to fetch real-time meal data.
+- 🖼️ **Recipe Cards:** Displays meal images with names in a clean grid layout.
+- 📱 **Responsive Design:** Works on desktop and mobile screens.
+- ⚠️ **Error Handling:** Shows a friendly message when no recipes are found or there’s a connection problem.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🔗 API Used
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**TheMealDB API**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Example endpoint:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+https://www.themealdb.com/api/json/v1/1/filter.php?i=${query}
+
+Replace `chicken` with the ingredient entered by the user.
+
+---
+
+## 🧰 Tech Stack
+
+| Category  | Technology                    |
+| --------- | ----------------------------- |
+| Framework | **React + TypeScript + Vite** |
+| Styling   | **Plain CSS**                 |
+| API       | **TheMealDB (Public API)**    |
+| Hosting   | **StackBlitz**                |
+
+---
+
+## 🚀 How to Run the Application
+
+1. Open the project on **StackBlitz** — no installation required.
+2. Wait for the preview window to load the app.
+3. Enter an ingredient (e.g., “egg”, “chicken”).
+4. Click **Search** to view matching recipes.
+5. Recipe cards will appear with images and titles.
+
+---
+
+## 🧠 Future Enhancements
+
+- 📋 Display full recipe details including ingredients and cooking instructions.
+- ⏱️ Add filters for preparation time or difficulty level.
+- 💾 Allow saving favorite recipes locally.
+- 🌍 Add dark-mode support and multi-language translation.
+
+---
+
+## 🧾 Deployment & Code Access
+
+- **Live App:** [https://stackblitz.com/run/recipe-ideas](https://stackblitz.com/run/recipe-ideas)
+- **Editable Code:** [https://stackblitz.com/edit/recipe-ideas](https://stackblitz.com/edit/recipe-ideas)
+
+> _(Replace the URLs above with your exact StackBlitz links if different.)_
+
+---
+
+## 🧑‍💻 Developer Notes
+
+- Built with React functional components and Hooks (`useState`, `useEffect`) for state and API management.
+- Uses plain CSS for lightweight, responsive styling.
+- Includes simple, readable code with inline comments for clarity.
+- Follows clean coding standards and error handling practices.
+
+---
+
+## 🏆 Submission Checklist
+
+✅ **Level 1 (50%)** – ChatGPT guidance link attached.  
+✅ **Level 2 (30%)** – Working app deployed on StackBlitz.  
+✅ **Level 3 (20%)** – Code shared with this detailed README and comments.
+
+---
+
+### 💬 Contact
+
+Developed by Rathi G
+📧 Email: grathi18012004@gmail.com
+📍 Project: _UI Take-Home Challenge – Recipe Ideas_
+
+---
+
+> © 2025 Recipe Ideas App – Developed for UI Take-Home Challenge.
