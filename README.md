@@ -68,7 +68,7 @@ Replace `chicken` with the ingredient entered by the user.
 
 ## 🧾 Deployment & Code Access
 
-- **Live App:** [https://stackblitz.com/run/recipe-ideas](https://stackblitz.com/run/recipe-ideas)
+- Recipe-Ideas App URL: https://vitejs-vite-duplicat-sifi.bolt.host/
 
 ---
 
