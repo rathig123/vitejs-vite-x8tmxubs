@@ -69,9 +69,6 @@ Replace `chicken` with the ingredient entered by the user.
 ## 🧾 Deployment & Code Access
 
 - **Live App:** [https://stackblitz.com/run/recipe-ideas](https://stackblitz.com/run/recipe-ideas)
-- **Editable Code:** [https://stackblitz.com/edit/recipe-ideas](https://stackblitz.com/edit/recipe-ideas)
-
-> _(Replace the URLs above with your exact StackBlitz links if different.)_
 
 ---
 
