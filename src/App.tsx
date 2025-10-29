@@ -27,10 +27,10 @@ function App() {
     if (data.meals) {
       setRecipes(data.meals);
     } else {
-      setError("No recipes found for that search.");
+      setError("😔 No recipes found for that ingredient. Try a different one!");
     }
   } catch (err) {
-    setError("Failed to fetch recipes. Please try again later.");
+    setError("⚠️ Unable to fetch recipes. Please check your internet connection.");
   } finally {
     setLoading(false);
   }

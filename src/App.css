@@ -60,3 +60,18 @@ body {
   justify-items: center;
   margin-top: 50px;
 }
+
+.error {
+  color: red;
+  font-weight: 500;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.loading {
+  color: #555;
+  font-style: italic;
+  margin-top: 1rem;
+  text-align: center;
+}
+
